@@ -1,0 +1,425 @@
+/*head*/
+/*slider*/
+body {
+    margin: 0;
+    font-family: 'Titillium Web', sans-serif;
+}
+  
+.slider {
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+    position: relative;
+    background-color: #800D00;
+}
+  
+.slide {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.5s ease-in-out;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    filter: brightness(1);
+}
+  
+.ad-text {
+    position: absolute;
+    color: white;
+    font-size: 30px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    font-family: 'Orbitron', sans-serif;
+}
+  
+.slide img:hover {
+    filter: brightness(0.5);
+    z-index: 0;
+}
+  
+.slide:hover .ad-text {
+    opacity: 1;
+}
+
+.ad-text {
+    filter: none;
+    z-index: 2;
+    opacity: 0;
+}
+  
+
+/*NavBar*/
+
+.mainnav .navbar {
+    width: 100%;
+    height: 50px;
+    background-color: #f4f4f4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+  
+.mainnav .nav-list {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+  
+.mainnav .nav-list li a {
+    text-decoration: none;
+    color: #000;
+    font-size: 16px;
+    padding: 5px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+  
+.mainnav .nav-list li a:hover {
+    font-size: 18px;
+    cursor: pointer;
+}
+  
+.mainnav .nav-list li a::after {
+    content: '';
+    display: block;
+    width: 0;
+    height: 2px;
+    background: #FF1801;
+    transition: width 0.3s;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+}
+  
+.mainnav .nav-list li a:hover::after {
+    width: 100%;
+}
+
+/*Tabs*/
+
+/*Contenedor*/
+
+.tabscont {
+    background-color: black;
+    height: auto;
+    width: auto;
+    padding-top: 2%;
+    padding-bottom: 2%;
+}
+
+#tab {
+    background-color: white;
+    height: auto;
+    width: 90%;
+    margin-left: 5%;
+    margin-right: 5%;
+    border-radius: 10px;
+}
+
+/*Home*/
+
+#welcomeimg {
+    border-radius: 10px;
+    margin-top: -7%;
+    position: relative;
+    z-index: 0;
+}
+
+.welcometxt {
+    margin-top: -28%;
+    color: white;
+    position: relative;
+    z-index: 3;
+}
+
+.bienv1 {
+    font-size: 30px;
+    font-weight: 700;
+    color: white;
+    position: relative;
+    z-index: 3;
+}
+
+.bienv4 {
+    font-size: 20px;
+    padding-top: 3%;
+}
+
+.bienv5 {
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.welcome {
+    padding: 1%;
+    padding-top: 2%;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+#logointernal {
+    height: 100px;
+    width: 300px;
+}
+
+.social {
+    height: 25%;
+    width: 100%;
+    margin-top: 7%;
+}
+
+.socialimg {
+    justify-content: center;
+    display: flex;
+}
+
+.socialimg img {
+    height: 75px;
+    width: 75px;
+    transition: width 0.3s;
+    transition: height 0.3s;
+}
+
+.socialimg img:hover {
+    cursor: pointer;
+    width: 100px;
+    height: 100px;
+}
+
+.socialtxt {
+    text-align: center;
+    font-size: 20px;
+}
+
+.podcastoption {
+    text-align: center;
+    padding: 1%;
+    margin-top: -5%;
+}
+
+.podcastimg img {
+    margin-top: 10px;
+    height: 200px;
+    width: 200px;
+    transition: filter 0.3s ease;
+    border-radius: 10px;
+}
+
+.podcastimg img:hover {
+    cursor: pointer;
+    filter: brightness(0.7);
+    height: 205px;
+    width: 205px;
+}
+
+/*Noticias*/
+
+.newscont iframe {
+    height: 100%;
+    width: 100%;
+    border-radius: 10px;
+}
+
+/*Pole*/
+
+.sub {
+    border-radius: 10px;
+}
+
+.sub .navbar {
+    display: flex;
+    justify-content: center;
+    background-color: #fff;
+    border-bottom: 2px solid #ccc;
+    border-radius: 10px;
+}
+
+.sub .nav-item {
+    padding: 1em 2em;
+    cursor: pointer;
+    position: relative;
+    transition: background-color 0.3s;
+    border-radius: 5px;
+}
+
+.sub .nav-item:hover::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: #FF1801;
+}
+
+.sub .nav-item.active {
+    background-color: #FF1801;
+    color: #fff;
+}
+
+.sub .content {
+    padding: 2em;
+    max-width: 800px;
+    margin: auto;
+}
+
+.sub .hidden {
+    display: none;
+}
+
+.sub h2 {
+    color: #FF1801;
+}
+
+.sub ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.sub  li {
+    padding: 0.5em 0;
+    border-bottom: 1px solid #ddd;
+}
+
+#imgpole {
+    box-shadow: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: left;
+}
+
+/*Blog*/
+
+.blogcont iframe {
+    padding: 2%;
+    box-shadow: 10px;
+    border-radius: 20px;
+    background-color: lightgray;
+    margin: 2%;
+    position: flex;
+    justify-content: center;
+}
+
+.blogcont {
+    position: relative;
+    justify-content: center;
+    width: 100%;
+}
+
+/*Galeria*/
+
+.gallery-container {
+    padding: 20px;
+    text-align: center;
+}
+
+.gallery-title {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    padding: 10px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: auto;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    border-radius: 10px;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.05);
+}
+
+.lightbox {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(8px);
+    background-color: rgba(0, 0, 0, 0.6);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.lightbox-content {
+    position: relative;
+    max-width: 90%;
+    max-height: 90%;
+}
+
+.lightbox-content img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.8);
+}
+
+.close-btn {
+    position: absolute;
+    top: -20px;
+    right: -20px;
+    font-size: 30px;
+    background: #FF1801;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .gallery-title {
+      font-size: 22px;
+    }
+}
+
+
+/*Footer*/
+
+.footer {
+    background-color: black;
+    width: auto;
+    height: 37%;
+}
+
+.footer img {
+    float: left;
+    margin-left: 30%;
+    margin-top: 7%;
+    width: 15%;
+}
+
+.infofooter {
+    float: left;
+    color: white;
+    margin-left: 1%;
+}
+
+.titleFoot {
+    font-size: 30px;
+}
+
+.contactoFoot2 {
+    color: white;
+}
+
+.develop {
+    font-size: 10px;
+}
